@@ -1,0 +1,59 @@
+person
+bicycle
+car
+motorcycle
+airplane
+bus
+train
+truck
+boat
+traffic light
+fire hydrant
+stop sign
+parking meter
+bench
+bird
+cat
+dog
+horse
+sheep
+cow
+elephant
+bear
+zebra
+giraffe
+backpack
+umbrella
+handbag
+tie
+suitcase
+bottle
+cup
+fork
+knife
+spoon
+bowl
+banana
+apple
+sandwich
+orange
+pizza
+donut
+cake
+chair
+sofa
+bed
+laptop
+mouse
+keyboard
+cell phone
+microwave
+oven
+toaster
+sink
+refrigerator
+clock
+scissors
+teddy bear
+hair drier
+toothbrush
